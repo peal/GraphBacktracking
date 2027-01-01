@@ -82,6 +82,7 @@ Dependencies := rec(
                            ["images", ">= 1.3.0"]
                          ],
   SuggestedOtherPackages := [ ],
+  TestPackages := [["quickcheck", ">=1.0.0"]],
   ExternalConditions := [ ],
 ),
 
